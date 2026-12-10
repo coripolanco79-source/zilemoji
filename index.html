@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f6f1">
+    <meta name="description" content="Meet Zilemoji: 2,264 expressive emojis, including original downloadable SVG vectors.">
+    <title>Zilemoji — feelings, illustrated</title>
+    <link rel="icon" href="./public/vectors/grinning-face.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Zilemoji home">
+        <span class="brand-mark" aria-hidden="true">Z</span>
+        <span>Zilemoji</span>
+      </a>
+      <nav class="top-links" aria-label="Main navigation">
+        <a href="#collection">Emoji set</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="header-button" href="#collection">Explore the set <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> A little more you in every message</p>
+          <h1 id="hero-title">Say it with<br><span class="accent-word">Zilemoji.</span></h1>
+          <p class="hero-description">A joyful collection of tiny expressions for all the big things. Find your feeling, copy it, and send it on its way.</p>
+          <a class="primary-button" href="#collection">Find your emoji <span aria-hidden="true">↓</span></a>
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true">
+              <span class="avatar avatar-yellow">☺</span>
+              <span class="avatar avatar-pink">♥</span>
+              <span class="avatar avatar-blue">✦</span>
+              <span class="avatar avatar-green">☻</span>
+            </div>
+            <span><strong>2,264</strong> ways to say it</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="A preview of Zilemoji vector art">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <span class="spark spark-one" aria-hidden="true">✦</span>
+          <span class="spark spark-two" aria-hidden="true">✧</span>
+          <span class="spark spark-three" aria-hidden="true">•</span>
+          <div class="sticker sticker-heart"><img src="./public/vectors/heart-eyes.svg" alt="Heart-eyes face"></div>
+          <div class="sticker sticker-main"><img src="./public/vectors/grinning-face.svg" alt="Grinning face"></div>
+          <div class="sticker sticker-fire"><img src="./public/vectors/fire.svg" alt="Fire"></div>
+          <div class="sticker sticker-cat"><img src="./public/vectors/cat-face.svg" alt="Cat face"></div>
+          <div class="art-caption"><span class="caption-line"></span> little icons, big feelings</div>
+        </div>
+        <div class="hero-bottom">
+          <span class="scribble" aria-hidden="true">✳</span>
+          <span>Pick a mood. Make it yours.</span>
+          <span class="hero-bottom-rule"></span>
+        </div>
+      </section>
+
+      <section id="collection" class="collection" aria-labelledby="collection-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE WHOLE MOODBOARD</p>
+            <h2 id="collection-title">Find your <span>face.</span></h2>
+          </div>
+          <p class="collection-count"><strong id="total-count">2,264</strong><br>emojis to explore</p>
+        </div>
+
+        <div class="toolbar">
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="visually-hidden">Search emojis</span>
+            <input id="search" type="search" placeholder="Search a feeling, thing, or moment..." autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <button id="favorites-toggle" class="favorites-toggle" type="button" aria-pressed="false">
+            <span aria-hidden="true">♡</span> Favorites <span id="favorite-count" class="favorite-count">0</span>
+          </button>
+        </div>
+        <div id="category-filters" class="category-filters" role="group" aria-label="Filter by emoji category"></div>
+
+        <div class="results-bar">
+          <p id="results-label" aria-live="polite">Loading the collection…</p>
+          <p class="vector-key"><span class="vector-dot"></span> Original SVG vector</p>
+        </div>
+        <div id="emoji-grid" class="emoji-grid" aria-live="polite"></div>
+        <div class="load-more-wrap">
+          <button id="load-more" class="load-more" type="button">Show more <span aria-hidden="true">↓</span></button>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div class="about-mark" aria-hidden="true">✳</div>
+        <div>
+          <p class="eyebrow">MADE FOR THE MOMENT</p>
+          <h2>Small pictures.<br><span>Whole conversations.</span></h2>
+        </div>
+        <p class="about-copy">Zilemoji is a 2,264-emoji collection curated from Unicode 16, with original, hand-crafted SVG illustrations for ten favorites. Search the collection, save favorites on this device, and copy any emoji in one click.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">Z</span><span>Zilemoji</span></a>
+      <span>Keep it expressive. © <span id="year"></span> Zilemoji</span>
+      <a href="#collection">Back to the good stuff ↑</a>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
