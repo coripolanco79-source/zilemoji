@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs><clipPath id="art"><circle cx="100" cy="100" r="82"/></clipPath></defs>
+
+              <path d="M100 26 L121 73 L172 79 L134 115 L144 166 L100 143 L56 166 L66 115 L28 79 L79 73Z" fill="#f7a4b8" stroke="#b54d69" stroke-width="7" stroke-linejoin="round"/>
+              <ellipse cx="77" cy="78" rx="16" ry="9" fill="#fff2b3" opacity=".7" transform="rotate(-35 77 78)"/>
+</svg>

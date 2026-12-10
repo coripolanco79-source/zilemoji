@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs><clipPath id="face"><circle cx="100" cy="100" r="82"/></clipPath></defs>
+  <circle cx="100" cy="100" r="82" fill="#8f5a3e"/>
+  <g clip-path="url(#face)">
+    <circle cx="125" cy="130" r="82" fill="#dda21c" opacity=".72"/>
+    <circle cx="100" cy="100" r="74" fill="#8f5a3e" opacity=".92"/>
+    <ellipse cx="72" cy="66" rx="26" ry="16" fill="#f3d5bd" transform="rotate(-35 72 66)" opacity=".9"/>
+  </g>
+
+  <circle cx="100" cy="100" r="82" fill="none" stroke="#dda21c" stroke-width="7"/>
+
+          <path d="M61 70 Q74 82 87 75" fill="none" stroke="#2b1a00" stroke-width="7" stroke-linecap="round"/>
+          <path d="M113 75 Q126 82 139 70" fill="none" stroke="#2b1a00" stroke-width="7" stroke-linecap="round"/>
+          <ellipse cx="74" cy="83" rx="7" ry="9" fill="#2b1a00"/>
+          <ellipse cx="126" cy="83" rx="7" ry="9" fill="#2b1a00"/>
+
+  <path d="M78 151 Q100 128 122 151" fill="none" stroke="#2b1a00" stroke-width="7" stroke-linecap="round"/>
+</svg>

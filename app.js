@@ -1,17 +1,4 @@
 const PAGE_SIZE = 72;
-const VECTOR_ASSETS = {
-  "1f600": "grinning-face.svg",
-  "1f602": "laughing-face.svg",
-  "1f622": "crying-face.svg",
-  "1f60d": "heart-eyes.svg",
-  "1f60e": "sunglasses-face.svg",
-  "1f973": "party-face.svg",
-  "2764-fe0f": "red-heart.svg",
-  "1f431": "cat-face.svg",
-  "1f525": "fire.svg",
-  "1f44d": "thumbs-up.svg",
-};
-
 const state = {
   emojis: [],
   category: "All",
@@ -36,7 +23,7 @@ function codepointKey(entry) {
 }
 
 function getVector(entry) {
-  return VECTOR_ASSETS[codepointKey(entry)] || null;
+  return `${entry.id}.svg`;
 }
 
 function getFilteredEmojis() {

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs><linearGradient id="heart" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7895"/><stop offset="1" stop-color="#dd315f"/></linearGradient></defs>
+  <path d="M100 169 C84 154 33 119 29 77 C25 37 74 25 100 60 C126 25 175 37 171 77 C167 119 116 154 100 169Z" fill="url(#heart)" stroke="#b62950" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M56 75 C57 58 72 52 84 61" fill="none" stroke="#ffb5c5" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="51" cy="108" r="5" fill="#ffb5c5" opacity=".9"/>
+</svg>
