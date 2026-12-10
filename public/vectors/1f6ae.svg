@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-  <defs><clipPath id="art"><circle cx="100" cy="100" r="82"/></clipPath></defs>
-
-              <path d="M100 28 L172 100 L100 172 L28 100Z" fill="#ff9d73" stroke="#bd5a3b" stroke-width="7" stroke-linejoin="round"/>
-              <ellipse cx="74" cy="72" rx="18" ry="11" fill="#fff2b3" opacity=".72" transform="rotate(-40 74 72)"/>
-              <circle cx="128" cy="127" r="10" fill="#bd5a3b" opacity=".35"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="200" height="200"><path fill="#3B88C3" d="M0 4c0-4 4-4 4-4h28s4 0 4 4v28s0 4-4 4H4s-4 0-4-4V4z"/><ellipse fill="#FFF" cx="23" cy="7.5" rx="3" ry="3.5"/><path fill="#FFF" d="M29 13s0-2-2-2h-7c-1 0-2 1-2 1l-2 2h-4s-1 0-1 1 1 1 1 1h5l2-2v17s0 1 1 1h1s1 0 1-1v-8s0-1 1-1 1 1 1 1v8s0 1 1 1h1s1 0 1-1v-9s2 0 2-2v-7z"/><path fill="#FFF" d="M6 22s-1 0-1-1 1-1 1-1 2 0 2 2v8h6v-8c0-2 2-2 2-2s1 0 1 1-1 1-1 1v8s0 2-2 2H8s-2 0-2-2v-8z"/><circle fill="#FFF" cx="11" cy="20" r="2"/></svg>

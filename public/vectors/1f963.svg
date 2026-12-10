@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-  <defs><clipPath id="art"><circle cx="100" cy="100" r="82"/></clipPath></defs>
-
-          <path d="M100 36 C137 36 162 66 159 101 C156 145 130 166 100 166 C70 166 44 145 41 101 C38 66 63 36 100 36Z" fill="#ff9d73" stroke="#bd5a3b" stroke-width="7"/>
-          <path d="M100 40 C82 27 62 29 53 41 C73 48 89 52 100 40Z" fill="#79a95b" stroke="#4d783e" stroke-width="5"/>
-          <ellipse cx="74" cy="76" rx="17" ry="12" fill="#fff2b3" opacity=".75" transform="rotate(-30 74 76)"/>
-          <circle cx="119" cy="118" r="7" fill="#bd5a3b" opacity=".38"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="200" height="200"><path fill="#A0041E" d="M16 31c8.837 0 16-7.163 16-16H0c0 8.837 7.164 16 16 16z"/><ellipse fill="#EA596E" cx="16" cy="15" rx="16.051" ry="8.917"/><ellipse fill="#662113" cx="16" cy="15" rx="14.641" ry="7.719"/><path fill="#99AAB5" d="M34 8c-1 0-4 1-8 4-4.525 3.394-7.596 2.187-7.596 2.187l.001.003C16.981 13.453 15.087 13 13 13c-4.418 0-8 2.015-8 4.5S8.582 22 13 22c2.773 0 5.216-.794 6.651-2 0 0 4.995-4.431 7.349-6 3-2 5-3 7-3s2-3 0-3z"/><ellipse fill="#CCD6DD" cx="13" cy="19" rx="5" ry="2.5"/></svg>

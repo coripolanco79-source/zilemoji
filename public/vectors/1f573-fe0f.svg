@@ -1,18 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-  <defs><clipPath id="face"><circle cx="100" cy="100" r="82"/></clipPath></defs>
-  <circle cx="100" cy="100" r="82" fill="#ffcf58"/>
-  <g clip-path="url(#face)">
-    <circle cx="125" cy="130" r="82" fill="#d09218" opacity=".72"/>
-    <circle cx="100" cy="100" r="74" fill="#ffcf58" opacity=".92"/>
-    <ellipse cx="72" cy="66" rx="26" ry="16" fill="#fff5a6" transform="rotate(-35 72 66)" opacity=".9"/>
-  </g>
-
-  <circle cx="100" cy="100" r="82" fill="none" stroke="#d09218" stroke-width="7"/>
-
-          <ellipse cx="74" cy="78" rx="9" ry="12" fill="#2b1a00"/>
-          <ellipse cx="126" cy="78" rx="9" ry="12" fill="#2b1a00"/>
-          <circle cx="77" cy="72" r="3" fill="#fff"/>
-          <circle cx="129" cy="72" r="3" fill="#fff"/>
-
-  <path d="M78 137 Q100 153 122 137" fill="none" stroke="#2b1a00" stroke-width="7" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="200" height="200"><path fill="#31373D" d="M18 11.001c-9.389 0-17 3.358-17 7.5s7.611 7.5 17 7.5 17-3.358 17-7.5-7.611-7.5-17-7.5z"/><path fill="#7D8B93" d="M33.871 19.284c.079-.256.129-.516.129-.783 0-1.418-1.16-2.676-3-3.699v2.778c1.083.51 2.05 1.08 2.871 1.704zM5 14.802c-1.84 1.023-3 2.281-3 3.699 0 .267.05.527.129.783C2.95 18.66 3.917 18.09 5 17.58v-2.778z"/><path fill="#CCD6DD" d="M18 12.001c-4.766 0-9.87 1.06-13 2.801v2.778c3.398-1.598 7.967-2.579 13-2.579s9.602.981 13 2.579v-2.778c-3.13-1.741-8.234-2.801-13-2.801z"/></svg>

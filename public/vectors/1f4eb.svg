@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-  <defs><clipPath id="art"><circle cx="100" cy="100" r="82"/></clipPath></defs>
-
-          <rect x="43" y="43" width="114" height="114" rx="28" fill="#8fd7ff" stroke="#3d79a9" stroke-width="7" transform="rotate(8 100 100)"/>
-          <rect x="67" y="67" width="66" height="66" rx="18" fill="#fff2b3" stroke="#3d79a9" stroke-width="5" transform="rotate(-8 100 100)"/>
-          <circle cx="100" cy="100" r="13" fill="#3d79a9"/>
-          <path d="M100 64 V45 M100 136 V155 M64 100 H45 M136 100 H155" stroke="#3d79a9" stroke-width="6" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="200" height="200"><path fill="#C1694F" d="M22 33c0 2.209-8 2.209-8 0V23c0-2.209 1.791-4 4-4s4 1.791 4 4v10z"/><path fill="#99AAB5" d="M26 3H10v20h24V11c0-4.418-3.582-8-8-8z"/><path fill="#292F33" d="M10 3c-4.418 0-8 3.582-8 8v12h16V11c0-4.418-3.582-8-8-8z"/><path fill="#99AAB5" d="M9 3c-3.866 0-7 3.582-7 8v12h14V11c0-4.418-3.134-8-7-8z"/><path fill="#DD2E44" d="M26 1h-4c-1.104 0-2 .896-2 2v12c0 1.104.896 2 2 2s2-.896 2-2V7h2c1.104 0 2-.896 2-2V3c0-1.104-.896-2-2-2z"/></svg>

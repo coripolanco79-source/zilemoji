@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-  <defs><clipPath id="art"><circle cx="100" cy="100" r="82"/></clipPath></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 36 36">
 
-              <path d="M100 28 L172 100 L100 172 L28 100Z" fill="#ff9d73" stroke="#bd5a3b" stroke-width="7" stroke-linejoin="round"/>
-              <ellipse cx="74" cy="72" rx="18" ry="11" fill="#fff2b3" opacity=".72" transform="rotate(-40 74 72)"/>
-              <circle cx="128" cy="127" r="10" fill="#bd5a3b" opacity=".35"/>
+  <rect x="1" y="1" width="34" height="34" rx="8" fill="#d8dce0"/>
+  <rect x="3" y="3" width="30" height="30" rx="6" fill="#fff"/>
+  <text x="18" y="26" text-anchor="middle" fill="#292f33" font-family="Arial,sans-serif" font-size="22" font-weight="700">1</text>
 </svg>

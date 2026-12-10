@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-  <defs><clipPath id="art"><circle cx="100" cy="100" r="82"/></clipPath></defs>
-
-          <path d="M38 90 L34 38 L76 63 Q100 53 124 63 L166 38 L162 92 Q174 111 165 136 Q151 172 100 173 Q49 172 35 136 Q26 111 38 90Z" fill="#b9df9a" stroke="#668c4d" stroke-width="7" stroke-linejoin="round"/>
-          <ellipse cx="72" cy="104" rx="7" ry="9" fill="#2b1a00"/><ellipse cx="128" cy="104" rx="7" ry="9" fill="#2b1a00"/>
-          <path d="M92 121 Q100 114 108 121 L100 129Z" fill="#b84c66"/>
-          <path d="M100 129 Q94 141 85 136 M100 129 Q106 141 115 136" fill="none" stroke="#668c4d" stroke-width="4" stroke-linecap="round"/>
-          <path d="M53 125 L25 120 M54 136 L27 143 M147 125 L175 120 M146 136 L173 143" stroke="#668c4d" stroke-width="3" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="200" height="200"><path fill="#E6AAAA" d="M35 18c0 6.075-4.925 11-11 11H12C5.925 29 1 24.075 1 18S5.925 7 12 7h12c6.075 0 11 4.925 11 11z"/><ellipse fill="#662113" cx="10" cy="18" rx="4" ry="6"/><ellipse fill="#662113" cx="26" cy="18" rx="4" ry="6"/></svg>

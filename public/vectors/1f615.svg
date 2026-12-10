@@ -1,18 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-  <defs><clipPath id="face"><circle cx="100" cy="100" r="82"/></clipPath></defs>
-  <circle cx="100" cy="100" r="82" fill="#f7bd3d"/>
-  <g clip-path="url(#face)">
-    <circle cx="125" cy="130" r="82" fill="#d99a16" opacity=".72"/>
-    <circle cx="100" cy="100" r="74" fill="#f7bd3d" opacity=".92"/>
-    <ellipse cx="72" cy="66" rx="26" ry="16" fill="#fff5a6" transform="rotate(-35 72 66)" opacity=".9"/>
-  </g>
-
-  <circle cx="100" cy="100" r="82" fill="none" stroke="#d99a16" stroke-width="7"/>
-
-          <ellipse cx="74" cy="78" rx="9" ry="12" fill="#2b1a00"/>
-          <ellipse cx="126" cy="78" rx="9" ry="12" fill="#2b1a00"/>
-          <circle cx="77" cy="72" r="3" fill="#fff"/>
-          <circle cx="129" cy="72" r="3" fill="#fff"/>
-
-  <path d="M78 137 Q100 153 122 137" fill="none" stroke="#2b1a00" stroke-width="7" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="200" height="200"><path fill="#FFCC4D" d="M36 18c0 9.941-8.059 18-18 18-9.94 0-18-8.059-18-18C0 8.06 8.06 0 18 0c9.941 0 18 8.06 18 18"/><ellipse fill="#664500" cx="11.5" cy="16.5" rx="2.5" ry="3.5"/><ellipse fill="#664500" cx="24.5" cy="16.5" rx="2.5" ry="3.5"/><path fill="#664500" d="M12 28c2-5 13-5 13-3 0 1-8-1-13 3z"/></svg>

@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-  <defs><clipPath id="art"><circle cx="100" cy="100" r="82"/></clipPath></defs>
-
-          <circle cx="100" cy="100" r="82" fill="#fff" stroke="#668c4d" stroke-width="7"/>
-          <clipPath id="flag"><circle cx="100" cy="100" r="82"/></clipPath>
-          <g clip-path="url(#flag)">
-            <rect x="18" y="18" width="164" height="55" fill="#b9df9a"/>
-            <rect x="18" y="73" width="164" height="55" fill="#668c4d" opacity=".82"/>
-            <rect x="18" y="128" width="164" height="55" fill="#fff2b3"/>
-            <circle cx="100" cy="100" r="14" fill="#fff" stroke="#668c4d" stroke-width="4"/>
-          </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="200" height="200"><path fill="#eee" d="M0 13.666h36v8.666H0Z"/><path fill="#007a3d" d="M32 5H4C1.791 5 0 6.94 0 9.333v4.333h36V9.333C36 6.94 34.209 5 32 5"/><path fill="#141414" d="M32 30.999H4c-2.209 0-4-1.94-4-4.333v-4.333h36v4.333c0 2.393-1.791 4.333-4 4.333z"/><path fill="#ce1126" d="m24.977 18.48-.633 1.945L26 19.223l1.656 1.202-.633-1.946 1.656-1.2h-2.047L26 15.332l-.632 1.945h-2.047zm-8 0-.633 1.945L18 19.223l1.656 1.202-.633-1.946 1.656-1.2h-2.047L18 15.332l-.632 1.945h-2.047zm-8 0-.633 1.945L10 19.223l1.656 1.202-.633-1.946 1.656-1.2h-2.047L10 15.332l-.632 1.945H7.321Z"/></svg>

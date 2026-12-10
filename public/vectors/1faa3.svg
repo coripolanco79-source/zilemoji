@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-  <defs><clipPath id="art"><circle cx="100" cy="100" r="82"/></clipPath></defs>
-
-          <rect x="43" y="43" width="114" height="114" rx="28" fill="#ff9d73" stroke="#bd5a3b" stroke-width="7" transform="rotate(8 100 100)"/>
-          <rect x="67" y="67" width="66" height="66" rx="18" fill="#fff2b3" stroke="#bd5a3b" stroke-width="5" transform="rotate(-8 100 100)"/>
-          <circle cx="100" cy="100" r="13" fill="#bd5a3b"/>
-          <path d="M100 64 V45 M100 136 V155 M64 100 H45 M136 100 H155" stroke="#bd5a3b" stroke-width="6" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="200" height="200"><path fill="#88C9F9" d="M3 9l4.786 23.182S10 35 18 35s10.214-2.818 10.214-2.818L33 9H3z"/><path fill="#3B88C3" d="M2 5h32v4H2z"/><ellipse fill="#3B88C3" cx="18" cy="9.042" rx="16" ry="3.958"/><ellipse fill="#55ACEE" cx="18" cy="5" rx="16" ry="4"/><ellipse fill="#004A77" cx="18" cy="4.625" rx="15" ry="3.375"/><path fill="#99AAB5" d="M18 26.413C8.406 26.413.602 18.489.602 8.75c0-.552.448-1 1-1s1 .448 1 1c0 8.637 6.908 15.663 15.398 15.663 8.491 0 15.398-7.026 15.398-15.663 0-.552.447-1 1-1s1 .448 1 1c0 9.739-7.804 17.663-17.398 17.663z"/><path fill="#292F33" d="M25.406 23.826C25.406 25.579 22.09 27 18 27s-7.406-1.421-7.406-3.174 2.116 0 7.406 0 7.406-1.753 7.406 0z"/></svg>
